@@ -1,7 +1,8 @@
 {
-  "count": 1,
+  "count": 2,
   "rooms": [
-    "401"
+    "210",
+    "310"
   ],
   "last_check_date_jst": "2026-12-30"
 }
